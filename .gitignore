@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Данные бота (вопросы в ожидании ответа)
+data/
